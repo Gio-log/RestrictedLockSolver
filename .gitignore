@@ -1,0 +1,5 @@
+.vs
+RestrictedLockSolver\bin
+RestrictedLockSolver\obj
+RestrictedLockSolver\bin\*
+RestrictedLockSolver\obj\*
